@@ -14,7 +14,7 @@ export default function App() {
   return (
     <div className="bg-[#0f172a] relative">
       
-      <div className="absolute inset-0 w-full  h-full pointer-events-none">
+      <div className="absolute inset-0 w-full h-full pointer-events-none">
         {particles.map((_, i) => (
           <div
             key={i}

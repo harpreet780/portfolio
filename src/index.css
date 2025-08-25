@@ -6,3 +6,42 @@
 :root {
   color-scheme: light dark;
 }
+html {
+  scroll-behavior: smooth;
+}
+.message-icons {
+  position: absolute;
+  inset: 0;
+  font-size: 35px;
+  color: rgba(255, 255, 255, 0.05);
+  pointer-events: none;
+}
+
+.message-icons svg {
+  position: absolute;
+  animation: float-random 8s ease-in-out infinite;
+}
+
+.message-icons svg:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+.message-icons svg:nth-child(2) { top: 20%; left: 80%; animation-delay: 0.7s; }
+.message-icons svg:nth-child(3) { top: 80%; left: 20%; animation-delay: 1.4s; }
+.message-icons svg:nth-child(4) { top: 70%; left: 70%; animation-delay: 2.1s; }
+.message-icons svg:nth-child(5) { top: 30%; left: 50%; animation-delay: 2.8s; }
+.message-icons svg:nth-child(6) { top: 60%; left: 30%; animation-delay: 3.5s; }
+.message-icons svg:nth-child(7) { top: 40%; left: 90%; animation-delay: 4.2s; }
+.message-icons svg:nth-child(8) { top: 90%; left: 60%; animation-delay: 4.9s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-30px); }
+}
+
+@keyframes float-delayed {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-40px); }
+}
+
+@keyframes float-random {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(20px, -20px); }
+}

@@ -1,6 +1,7 @@
 import React from "react";
-import { FaCode } from "react-icons/fa";
-
+import { FaCode, FaComments, FaEnvelope, FaHtml5, FaInbox, FaPaperPlane, FaPhone, FaReact } from "react-icons/fa";
+import { PiChatFill } from "react-icons/pi";
+import { SiMui, SiTailwindcss  } from "react-icons/si";
 const Skills = () => {
   const skills = [
     "React.js",
@@ -23,65 +24,19 @@ const Skills = () => {
     "Webpack",
     "Trello"
   ];
-
-  const toolsLeft = [
-    "/images/firebase-logo.webp",
-    "/images/html.webp",
-    "/images/css-logo-04.webp",
-    "/images/flash.png",
-    "/images/github-logo.png",
-    "/images/Gmail-logo.png",
-    "/images/GraphQL-logo.png",
-    "/images/Heroku-logo.webp",
-    "/images/react.png",
-    "/images/figma-logo.png",
-    "/images/express-js-logo.webp",
-    "/images/expo-logo.webp",
-    "/images/material_ui-logo.png",
-    "/images/jira-logo.webp",
-    "/images/js.jpg",
-    "/images/django-logo.webp",
-    "/images/bitrise-logo.webp",
-    "/images/aws-logo-logo.webp",
-    "/images/appstoe_logo.png",
-    "/images/mongodb-logo.webp",
-    "/images/wordpress-logo.webp",
-    "/images/sqlite-logo.webp",
-    "/images/tailwind-css-2.webp",
-    "/images/Typescript_logo.webp",
-  ];
-  
-  const toolsRight = [
-    "/images/flash.png",
-    "/images/expo-logo.webp",
-    "/images/jira-logo.webp",
-    "/images/Typescript_logo.webp",
-    "/images/firebase-logo.webp",
-    "/images/html.webp",
-    "/images/GraphQL-logo.png",
-    "/images/react.png",
-    "/images/github-logo.png",
-    "/images/css-logo-04.webp",
-    "/images/material_ui-logo.png",
-    "/images/js.jpg",
-    "/images/figma-logo.png",
-    "/images/Gmail-logo.png",
-    "/images/Heroku-logo.webp",
-    "/images/django-logo.webp",
-    "/images/wordpress-logo.webp",
-    "/images/sqlite-logo.webp",
-    "/images/tailwind-css-2.webp",
-    "/images/express-js-logo.webp",
-    "/images/aws-logo-logo.webp",
-    "/images/expo-logo.webp",
-    "/images/drupal-logo.webp",
-    "/images/mongodb-logo.webp",
-    "/images/bitrise-logo.webp",
-    "/images/appstoe_logo.png",
-  ];
   
   return (
-    <section id="skills" className="py-16 relative overflow-hidden">
+    <section id="skills" className="py-10 sm:py-16 relative overflow-hidden">
+       <div className="message-icons">
+        <FaReact />
+        <FaHtml5 />
+        <SiTailwindcss />
+        <SiTailwindcss />
+        <SiTailwindcss />
+        <FaHtml5 />
+        <SiTailwindcss />
+        <SiMui />
+      </div>
           {/* Background Effects */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <div className="absolute w-[300px] h-[300px] bg-purple-500/20 rounded-full blur-[180px] top-40 -left-40"></div>
@@ -103,7 +58,7 @@ const Skills = () => {
 
         {/* Skills Card */}
         <div className="max-w-4xl mx-auto">
-          <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-8">
+          <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-3 sm:p-8 hover:bg-white/10 hover:border-white/20 transition">
             <div className="flex items-center mb-8">
               <div className="w-10 h-10 bg-gradient-to-r from-purple-500 to-cyan-400 rounded-md flex items-center justify-center mr-4 shadow-lg">
                 <FaCode className="w-5 h-5 text-white" />
@@ -118,7 +73,7 @@ const Skills = () => {
               {skills.map((skill, i) => (
                 <div
                   key={i}
-                  className="bg-gradient-to-tr from-purple-500/10 to-cyan-400/10 backdrop-blur-lg border border-white/10 rounded-xl p-3 text-center text-gray-200 font-medium text-sm transition-transform duration-300 hover:border-purple-400 hover:text-purple-400 hover:-translate-y-1 hover:shadow-lg hover:bg-gradient-to-r hover:from-purple-400/20 hover:to-cyan-400/20 hover:text-white cursor-pointer"
+                  className="bg-gradient-to-tr from-purple-500/10 to-cyan-400/10 backdrop-blur-lg border border-white/10 rounded-xl p-3 text-center text-gray-200 font-medium text-sm transition-transform duration-300 hover:border-purple-400 hover:text-purple-400 sm:hover:-translate-y-1 hover:shadow-lg hover:bg-gradient-to-r hover:from-purple-400/20 hover:to-cyan-400/20 hover:text-white cursor-pointer"
                 >
                   {skill}
                 </div>

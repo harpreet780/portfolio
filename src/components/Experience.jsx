@@ -17,13 +17,13 @@ const skills = [
     "Material UI",
     "Bootstrap",]
 
-    
+
 
 export default function Experience() {
     return (
         <section
             id="experience"
-            className="relative py-20 overflow-hidden"
+            className="relative sm:py-20 py-5 overflow-hidden"
         >
             {/* Floating Emojis */}
             <div className="absolute inset-0 text-4xl opacity-10 pointer-events-none">
@@ -31,7 +31,7 @@ export default function Experience() {
 
             </div>
 
-            <div className="relative max-w-4xl mx-auto px-6">
+            <div className="relative max-w-4xl mx-auto px-4">
                 {/* Section Header */}
                 <div className="text-center mb-12">
                     <h2 className="text-4xl font-bold text-white">
@@ -48,12 +48,12 @@ export default function Experience() {
                 {/* Timeline */}
                 <div className="relative">
                     {/* Vertical Line */}
-                    <div className="absolute left-6 top-0 bottom-0 w-1 bg-gradient-to-b from-purple-500 via-blue-500 to-cyan-400 rounded"></div>
-                    <div className="relative pl-16 mb-12">
-                        {/* Dot */}
-                        <div className="absolute left-3 top-2 w-6 h-6 rounded-full bg-gradient-to-r from-purple-500 to-cyan-400 border-4 border-black shadow-lg">
+                    <div className="hidden sm:block absolute left-6 top-0 bottom-0 w-1 bg-gradient-to-b from-purple-500 via-blue-500 to-cyan-400 rounded"></div>
+                    <div className="relative sm:pl-16 p-0 mb-12">
+                        {/* Dot */} 
+                        <div className="hidden sm:block absolute left-3 top-2 w-6 h-6 rounded-full bg-gradient-to-r from-purple-500 to-cyan-400 border-4 border-black shadow-lg">
                         </div>
-                        <div className="relative bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-6 hover:bg-white/10 hover:border-white/20 hover:scale-[1.02] transition">
+                        <div className="relative bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-6 hover:bg-white/10 hover:border-white/20 transition">
                             <div className="absolute -top-3 -right-3 bg-gradient-to-r from-purple-500 to-cyan-400 text-white text-xs font-bold px-3 py-1 rounded-full flex items-center gap-1 animate-bounce">
                                 <FaBolt size={14} />
                                 Current

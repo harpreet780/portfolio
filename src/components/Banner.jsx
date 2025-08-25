@@ -37,7 +37,7 @@ export default function Banner() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden py-20"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-10 sm:pb-20"
     >
       {/* Background Effects */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
@@ -46,7 +46,7 @@ export default function Banner() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 text-center max-w-4xl px-6">
+      <div className="relative z-10 text-center max-w-4xl px-4">
         <h1 className="text-6xl md:text-7xl font-extrabold mb-4 bg-gradient-to-r from-purple-500 to-cyan-400 bg-clip-text text-transparent animate-pulse">
           HARPREET
         </h1>
@@ -55,12 +55,12 @@ export default function Banner() {
         </h2>
 
         {/* Info Badge */}
-        <div className="inline-flex items-center gap-4 px-6 py-3 mb-10 rounded-full border border-gray-700 bg-black/40 backdrop-blur-lg">
-          <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+        <div className="block sm:inline-flex items-center gap-4 px-6 py-3 mb-10 rounded-full border border-gray-700 bg-black/40 backdrop-blur-lg">
+          <span className="absolute left-[50px] top-[25px] sm:static w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
           <span className="text-lg font-semibold text-cyan-400">
             React.js Specialist
           </span>
-          <div className="w-px h-6 bg-gray-700"></div>
+          <div className=" w-full h-[1px] my-3 sm:my-0 sm:w-px sm:h-6 bg-gray-700"></div>
           <span className="text-gray-400 font-medium">4.5+ Years Experience</span>
         </div>
 
@@ -73,27 +73,27 @@ export default function Banner() {
         <div className="flex flex-wrap justify-center gap-6 mb-12">
           <a
             href="#projects"
-            className="flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-purple-500 to-cyan-400 text-white font-medium shadow-lg transition-transform "
+            className="w-full sm:w-auto justify-center flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-purple-500 to-cyan-400 text-white font-medium shadow-lg transition-transform "
           >
             <FiSend className="text-lg" /> Explore My Work
           </a>
           <a
             href="#contact"
-            className="flex items-center gap-2 px-6 py-3 rounded-full border border-cyan-400 text-cyan-400 font-medium hover:bg-cyan-400/10 transition"
+            className="w-full sm:w-auto justify-center flex items-center gap-2 px-6 py-3 rounded-full border border-cyan-400 text-cyan-400 font-medium hover:bg-cyan-400/10 transition"
           >
             <FiUser className="text-lg" /> Let&apos;s Connect
           </a>
           <a
             href="/cv.pdf"
-            className="flex items-center gap-2 px-6 py-3 rounded-full bg-gray-800 text-gray-200 font-medium hover:bg-gray-700 transition"
+            className="w-full sm:w-auto justify-center flex items-center gap-2 px-6 py-3 rounded-full bg-gray-800 text-gray-200 font-medium hover:bg-gray-700 transition"
           >
             <FiDownload className="text-lg" /> Download CV
           </a>
         </div>
 
         {/* Tech Tags */}
-        <div className="flex flex-wrap justify-center gap-4">
-          {["React.js", "TypeScript", "Tailwind CSS", "Redux", "Next.js", "Git"].map(
+        <div className="w-full sm:w-auto justify-center flex flex-wrap justify-center gap-4">
+          {["React.js", "TypeScript", "Tailwind CSS", "Next.js", "Git"].map(
             (tag) => (
               <span
                 key={tag}

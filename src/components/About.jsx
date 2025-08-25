@@ -40,7 +40,7 @@ const About = () => {
     return (
         <section
             id="about"
-            className="relative overflow-hidden py-20"
+            className="relative overflow-hidden py-8 sm:py-20"
         >
             {/* Floating Background Shapes */}
             <div className="absolute top-1/5 left-1/5 w-[500px] h-[500px] bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-full blur-3xl animate-pulse" />
@@ -50,14 +50,14 @@ const About = () => {
             {/* Code Symbols */}
             <div className="absolute inset-0 text-6xl font-mono text-white/5 pointer-events-none">
                 <span className="absolute top-[10%] left-[10%] animate-bounce">&lt;/&gt;</span>
-                <span className="absolute top-[60%] left-[30%] animate-bounce delay-1200">||</span>
+                <span className="absolute top-[70%] sm:top-[60%] left-[30%] animate-bounce delay-1200">||</span>
                 <span className="absolute top-[40%] left-[90%] animate-bounce delay-1500">++</span>
                 <span className="absolute top-[90%] left-[60%] animate-bounce delay-2000">/&gt;</span>
             </div>
 
-            <div className="container mx-auto relative z-10 px-6 lg:px-12">
+            <div className="container mx-auto relative z-10 px-4 lg:px-12">
                 {/* Section Header */}
-                <div className="text-center mb-16">
+                <div className="text-center mb-5 sm:mb-16">
                     <h2 className="text-4xl md:text-5xl font-bold text-white">
                         About{" "}
                         <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">
@@ -71,7 +71,7 @@ const About = () => {
                 </div>
 
                 {/* About Content */}
-                <div className="flex flex-col md:flex-row gap-12 mb-16">
+                <div className="flex flex-col md:flex-row gap-5 sm:gap-12 mb-16">
                     {/* Journey */}
                     <div className="flex-1 bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-6 hover:bg-white/10 hover:border-white/20 transition flex flex-col">
                         <h3 className="text-2xl font-bold text-white mb-4">My Journey</h3>
@@ -94,7 +94,7 @@ const About = () => {
                         <h4 className="text-2xl font-bold text-white mb-4">
                             What I Bring
                         </h4>
-                        <div className="grid grid-cols-2 gap-3 text-gray-300">
+                        <div className="sm:grid grid-cols-2 gap-3 text-gray-300">
                             {keypoints.map((skill, i) => (
                                 <div key={i} className="flex items-center gap-2">
                                     <span className="w-2 h-2 rounded-full bg-gradient-to-r from-purple-400 to-cyan-400" />
@@ -114,7 +114,7 @@ const About = () => {
                             Achievements
                         </span>
                     </h3>
-                    <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+                    <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-5 sm:gap-6">
                         {keyIcons.map((a, i) => (
                             <div
                                 key={i}
