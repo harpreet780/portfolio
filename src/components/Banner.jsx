@@ -39,11 +39,20 @@ export default function Banner() {
       id="home"
       className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-10 sm:pb-20"
     >
+        <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
       {/* Background Effects */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+      {/* <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <div className="absolute w-[600px] h-[600px] bg-purple-500/20 rounded-full blur-[180px] -top-40 -left-40"></div>
         <div className="absolute w-[500px] h-[500px] bg-cyan-400/20 rounded-full blur-[150px] top-40 right-0"></div>     
-      </div>
+      </div> */}
 
       {/* Content */}
       <div className="relative z-10 text-center max-w-4xl px-4">
