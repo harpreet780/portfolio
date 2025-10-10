@@ -37,7 +37,7 @@ const Contact = () => {
               </div>
               <div>
                 <h4 className="text-white font-semibold">Email</h4>
-                <p className="text-gray-300">harpreetsaini7973@email.com</p>
+                <p className="text-gray-300">harpreetsaini7973@gmail.com</p>
               </div>
             </a>
 

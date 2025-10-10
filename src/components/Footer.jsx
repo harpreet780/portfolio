@@ -18,7 +18,7 @@ const Footer = () => {
         </div>
         <div>
           <h4 className="text-white font-semibold mb-4">Contact Info</h4>
-          <p>harpreetsaini7973@email.com</p>
+          <p>harpreetsaini7973@gmail.com</p>
           <p>7973959228</p>
           <p>Punjab, India</p>
           <div className="flex justify-start space-x-4 mt-4">
@@ -45,7 +45,7 @@ const Footer = () => {
 
             {/* Mail */}
             <a
-              href="mailto:harpreetsaini7973@email.com"
+              href="mailto:harpreetsaini7973@gmail.com"
               target="_blank"
               rel="noopener noreferrer"
               className="group relative p-2 bg-black/40 backdrop-blur rounded-full border border-gray-600 hover:border-blue-400 transition-all duration-300 hover:scale-110"

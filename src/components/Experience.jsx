@@ -59,7 +59,7 @@ export default function Experience() {
                                 Current
                             </div>
 
-                            <h3 className="text-xl font-bold text-white">Frontend Developer</h3>
+                            <h3 className="text-xl font-bold text-white">Senior Frontend Developer</h3>
                             <div className="flex items-center gap-2 text-purple-400 font-semibold mb-3">
                                 <FaBuilding size={16} /> Keymouse IT Pvt Limited
                             </div>

@@ -10,6 +10,8 @@ const Skills = () => {
     "HTML5",
     "CSS3",
     "Tailwind CSS",
+    "Shadcn UI",
+    "Material UI",
     "Bootstrap",
     "SASS/SCSS",
     "Redux",
@@ -22,7 +24,7 @@ const Skills = () => {
     "Figma",
     "ES6+",
     "Webpack",
-    "Trello"
+    "Styled Components"
   ];
   
   return (
