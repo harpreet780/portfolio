@@ -95,7 +95,7 @@ export default function Banner() {
           </a>
           <a
             href="https://drive.google.com/file/d/1TukeI29dH-CDep1LlSys9bVxWmNUSMkz/view"
-            target=""
+            target="_blank"
             className="w-full sm:w-auto justify-center flex items-center gap-2 px-6 py-3 rounded-full bg-gray-800 text-gray-200 font-medium hover:bg-gray-700 transition"
           >
             <FiDownload className="text-lg" /> Download CV
